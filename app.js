@@ -33,7 +33,7 @@ switch (operation) {
     case "decompress":
         decompressFile(text)
             .then(outputFile => {
-                console.log("File compressed : ", outputFile);
+                console.log("File de-compressed : ", outputFile);
             }).catch(error => {
                 console.log("Compression failed : ",error.message);
             })

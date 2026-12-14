@@ -1,6 +1,5 @@
 const fs = require('fs')
 const zlib = require('zlib')
-const path =require('path')
 
 function validateInputFile(inputFile){
     if (!inputFile) {
